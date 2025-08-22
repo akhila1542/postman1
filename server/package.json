@@ -1,0 +1,20 @@
+{
+  "name": "todoproject",
+  "version": "1.0.0",
+  "description": "postmanproject",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "git",
+    "github",
+    "postman"
+  ],
+  "author": "Akhila",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
